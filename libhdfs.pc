@@ -1,0 +1,12 @@
+prefix=/usr
+exec_prefix=${prefix}
+libdir=${exec_prefix}/lib
+includedir=${prefix}/include
+
+Name: libhdfs
+Description: Hadoop Distributed File System C library
+Version: 1.0.0
+URL: https://github.com/jojochuang/hdfs-devel
+Requires:
+Libs: -lhdfs
+Cflags: -I${includedir}
